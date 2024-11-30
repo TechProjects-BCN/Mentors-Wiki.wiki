@@ -1,1 +1,1 @@
-Copyright TechProjects (c) 2024
+Copyright TechProjects (c) 2024. **Licensed under the GNU General Public License v3.0. Read [License](https://github.com/TechProjects-BCN/.github/blob/main/LICENSE) for more information**
